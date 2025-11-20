@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crown Quest — King Fight</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="intro">
+    <img src="sadking-removebg-preview.png" class="intro-king" alt="Sad King">
+
+    <h1>Crown Quest</h1>
+
+    <p class="story-text">
+        The king has lost his crown. Help him get it back by answering more than 8 questions!
+    </p>
+
+    <p>Enter your name to begin the adventure</p>
+
+    <input id="nameInput" placeholder="Your Name">
+
+    <button id="startBtn">Start Game</button>
+</div>
+
+  <!-- GAME AREA -->
+  <div class="game hidden">
+
+    <div class="hud">
+      <span>Name: <b id="hudName"></b></span>
+      <span>Score: <b id="hudScore"></b></span>
+      <span>Health: <b id="hudHealth"></b></span>
+      <span id="timerText">Time: 10</span>
+    </div>
+
+    <div class="scene">
+      <img id="bgImg" src="palace.jpeg" class="bg">
+      <div id="kingContainer" class="king-area">
+        <img id="kingSprite" src="king-removebg-preview.png" class="king">
+      </div>
+      <img id="crownTarget" src="Crown-removebg-preview.png" class="crown">
+    </div>
+
+    <div class="story-box">
+      <p id="storyText"></p>
+    </div>
+
+    <div id="questionText" class="question"></div>
+
+    <div id="optionsWrap" class="options"></div>
+
+    <button id="nextBtn" class="hidden">Next</button>
+    <button id="skipBtn">Skip</button>
+
+    <p id="feedback"></p>
+  </div>
+
+  <!-- END SCREEN -->
+  <div class="end hidden">
+    <h1 id="endTitle"></h1>
+      <img id="endKingImg" class="end-king" style="height:200px; margin:20px auto; display:block;">
+
+    <p id="endScore"></p>
+    <button id="replayBtn">Play Again</button>
+    <button id="homeBtn">Home</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
